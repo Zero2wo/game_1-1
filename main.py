@@ -1,5 +1,5 @@
 def new():
-    print("Hello")
+    print("Hello World")
     return
 
 new()
